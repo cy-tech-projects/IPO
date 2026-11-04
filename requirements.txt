@@ -1,16 +1,17 @@
 # Data Science & Statistical Analysis
-pandas>=2.0.0
+pandas>=2.1.0  # DataFrame.map
 numpy>=1.24.0
 scipy>=1.10.0
 statsmodels>=0.14.0
 
 # Visualization
-matplotlib>=3.7.0
+matplotlib>=3.9.0  # boxplot(tick_labels=...)
 seaborn>=0.13.0
 plotly>=5.14.0
 
 # Data Processing
-openpyxl>=3.11.0  # Pour lire les fichiers Excel (.xlsx)
+yfinance>=0.2.40  # Téléchargement des prix (performance_12m_h4.ipynb, si le cache est absent)
+openpyxl>=3.1.0  # Pour lire les fichiers Excel (.xlsx)
 xlrd>=2.0.1
 
 # Jupyter & Notebooks
