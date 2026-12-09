@@ -60,3 +60,7 @@ Thumbs.db
 *.out
 rapport/
 slides/
+
+# Secrets et fichiers temporaires Office
+.env
+~$*
